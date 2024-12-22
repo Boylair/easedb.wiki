@@ -160,7 +160,6 @@ async_db = AsyncDatabase('postgresql://username:password@localhost/database_name
 
 4. **Budget and Resources**
    - Free, Embedded → SQLite
-   - Open-source → MySQL, PostgreSQL
    - Enterprise Support → PostgreSQL
 
 ## Best Practices
